@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSS Result Computing System</title>
+    <marquee><b>Welcome, CKC Result Checking System</b></marquee>
+   <link ref="stylesheet.css" href="stylesheet.css">
+   <link ref="jscript.js" href="jscript.js">
+   <center><img src="c:\Users\HP Emmy\Desktop\New folder (2)\Result web software\download (1).jpg" width="150" height="90"></center>
+</head>
+<body>
+
+    <div class="container">
+        <center><h1>Junior Secondary School Result System</h1></center>
+        <center><h3>Result Term Computing Examination 2025/2026</h3></center>
+        <div class="student-info">
+            <input type="text" id="studentName" placeholder="Enter Student FullName"> FullName<br>
+            <input type="text" id="studentClass" placeholder="Enter Class (JSS1, JSS2, JSS3)"> Class <br>
+            <input type="number" id="studentid" placeholder="Enter Admission number"> Admission number<br>
+            <input type="number" id="studentage" placeholder="Enter Student Age"> Age<br>
+            <p><b>Select your gender</b></p>
+            <select>
+                <option value ="None">None</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Others">Others</option>
+            </select><br>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Score</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+
+            <tbody id="subjectTable">
+            </tbody>
+        </table>
+
+        <button onclick="computeResult()">Compute Result</button>
+
+        <div class="result-box">
+            <h2>Result Summary</h2>
+            <p><strong>Total Score:</strong> <span id="total"></span></p>
+            <p><strong>Average:</strong> <span id="average"></span></p>
+            <p><strong>Teacher's Remark:</strong> <span id="remark"></span></p>
+            <p><strong>Principal's Signature:</strong><span id="sign"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <h5><p><center>© 2026 Result Checking software.</center></p></h5>
+</body>
+</html>
